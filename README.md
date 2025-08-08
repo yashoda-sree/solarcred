@@ -3,6 +3,7 @@
 **A Decentralized Clean Energy Credit System Built on Hedera Hashgraph**
 
 SolarCred is a revolutionary platform that tokenizes clean energy generation and consumption, creating a transparent and incentivized ecosystem for renewable energy production. Built on Hedera's enterprise-grade blockchain, it tracks solar energy generation in real-time and rewards producers with tokenized credits.
+Contract Deployed - https://hashscan.io/testnet/contract/0.0.6519578
 
 ## 🌟 Overview
 
